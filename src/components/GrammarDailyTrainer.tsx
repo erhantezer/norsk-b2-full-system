@@ -34,90 +34,107 @@ export default function GrammarDailyTrainer() {
   }
 
   return (
-    <main style={{ padding: 24, maxWidth: 1100, margin: "0 auto" }}>
-      <h1 style={{ fontSize: 34, fontWeight: 800 }}>
-        90 Günlük B2 Gramer Antrenörü
-      </h1>
-
-      <p style={{ marginTop: 8, color: "#555" }}>
-        Her gün 1 gramer konusu, 20 örnek cümle ve her örneğin altında kendi
-        cümleni yazma alanı.
-      </p>
-
-      <section
-        style={{
-          display: "flex",
-          flexWrap: "wrap",
-          gap: 8,
-          marginTop: 24,
-          marginBottom: 24,
-        }}
-      >
-        {grammar90.map((item) => (
-          <button
-            key={item.day}
-            onClick={() => setSelectedDay(item.day)}
-            style={{
-              padding: "8px 12px",
-              borderRadius: 12,
-              border: "1px solid #ddd",
-              background: selectedDay === item.day ? "#111827" : "white",
-              color: selectedDay === item.day ? "white" : "#111827",
-              cursor: "pointer",
-            }}
-          >
-            Gün {item.day}
-          </button>
-        ))}
-      </section>
-
-      <section
-        style={{
-          background: "white",
-          border: "1px solid #e5e7eb",
-          borderRadius: 20,
-          padding: 24,
-          marginBottom: 24,
-        }}
-      >
-        <div style={{ fontSize: 14, fontWeight: 700, color: "#666" }}>
-          Gün {day.day} · {day.level}
+    <section className="content grammarContent">
+      <div className="hero grammarHero">
+        <div>
+          <span className="pill">Norsk B2 Grammar System</span>
+          <h1>90 Günlük B2 Gramer Antrenörü</h1>
+          <p>
+            Her gün 1 gramer konusu, 20 örnek cümle ve her örneğin altında
+            kendi Norveççe cümleni yazma alanı.
+          </p>
         </div>
-
-        <h2 style={{ fontSize: 28, marginTop: 8 }}>{day.title}</h2>
-
-        <p style={{ marginTop: 12, fontSize: 18 }}>
-          <strong>Kural:</strong> {day.ruleTr}
-        </p>
-      </section>
-
-      <section style={{ display: "grid", gap: 18 }}>
+      </div>
+  
+      <div className="panel grammarDayPanel">
+        <h2>Gün seç</h2>
+  
+        <div className="grammarDayGrid">
+          {grammar90.map((item) => (
+            <button
+              key={item.day}
+              onClick={() => setSelectedDay(item.day)}
+              className={selectedDay === item.day ? "selected" : ""}
+            >
+              <strong>Gün {item.day}</strong>
+              <span>{item.title}</span>
+              <small>{item.level}</small>
+            </button>
+          ))}
+        </div>
+      </div>
+  
+      <div className="panel grammarTopicPanel">
+        <div className="topline">
+          <div>
+            <span className="pill">
+              Gün {day.day} · {day.level}
+            </span>
+  
+            <h2>{day.title}</h2>
+  
+            <p>
+              <strong>Kural:</strong> {day.ruleTr}
+            </p>
+          </div>
+        </div>
+      </div>
+  
+      <section className="grammarExampleGrid">
         {day.examples.map((example, index) => (
-          <article
-            key={example.id}
-            style={{
-              background: "white",
-              border: "1px solid #e5e7eb",
-              borderRadius: 20,
-              padding: 20,
-            }}
-          >
-            <h3 style={{ fontSize: 18, fontWeight: 800 }}>
-              Örnek {index + 1}
-            </h3>
-
-            <p style={{ marginTop: 10, fontSize: 18 }}>
+          <article key={example.id} className="flash grammarExampleCard">
+            <span className="num">{index + 1}</span>
+  
+            <h3>Örnek {index + 1}</h3>
+  
+            <div className="norwegianExampleBox">
               {example.norwegian}
-            </p>
-
-            <p style={{ marginTop: 8, color: "#666" }}>
-              {example.translation}
-            </p>
-
-            <p style={{ marginTop: 8, fontWeight: 600 }}>
-              Görev: {example.task}
-            </p>
-
+            </div>
+  
+            {day.title === "Setningsledd" && (
+              <div className="grammarAnalysisBox">
+                <h4>Setningsledd analizi</h4>
+  
+                <div className="grammarAnalysisGrid">
+                  <div>
+                    <strong>Subjekt</strong>
+                    <span>Kim/ne yapıyor?</span>
+                  </div>
+  
+                  <div>
+                    <strong>Verbal</strong>
+                    <span>Cümledeki fiil</span>
+                  </div>
+  
+                  <div>
+                    <strong>Objekt</strong>
+                    <span>Fiilden etkilenen şey/kişi</span>
+                  </div>
+  
+                  <div>
+                    <strong>Adverbial</strong>
+                    <span>Zaman, yer, sebep, biçim</span>
+                  </div>
+                </div>
+              </div>
+            )}
+  
+            <div className="grammarInfoGrid">
+              <div className="grammarInfoBox">
+                <h4>Açıklama</h4>
+                <p>{example.translation}</p>
+              </div>
+  
+              <div className="grammarInfoBox">
+                <h4>Görev</h4>
+                <p>{example.task}</p>
+              </div>
+            </div>
+  
+            <label className="grammarAnswerLabel">
+              Senin cümlen
+            </label>
+  
             <textarea
               value={answers[example.id] ?? ""}
               onChange={(event) =>
@@ -125,19 +142,10 @@ export default function GrammarDailyTrainer() {
               }
               placeholder="Buraya kendi Norveççe cümleni yaz..."
               rows={4}
-              style={{
-                width: "100%",
-                marginTop: 14,
-                padding: 14,
-                borderRadius: 14,
-                border: "1px solid #d1d5db",
-                fontSize: 16,
-                resize: "vertical",
-              }}
             />
           </article>
         ))}
       </section>
-    </main>
+    </section>
   );
 }

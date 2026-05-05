@@ -1,1 +1,16 @@
 {"timestamp":"00:00:00.876","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:02:23.586","source":"Server","level":"LOG","message":"✓ Compiled in 19ms"}
+{"timestamp":"00:04:26.420","source":"Server","level":"LOG","message":"✓ Compiled in 6ms"}
+{"timestamp":"00:04:27.995","source":"Server","level":"LOG","message":"✓ Compiled in 12ms"}
+{"timestamp":"00:04:41.272","source":"Server","level":"LOG","message":"✓ Compiled in 5ms"}
+{"timestamp":"00:05:01.099","source":"Server","level":"LOG","message":"✓ Compiled in 6ms"}
+{"timestamp":"00:07:36.509","source":"Server","level":"LOG","message":"✓ Compiled in 8ms"}
+{"timestamp":"00:08:10.125","source":"Server","level":"LOG","message":"✓ Compiled in 4ms"}
+{"timestamp":"00:09:33.024","source":"Server","level":"LOG","message":"✓ Compiled in 5ms"}
+{"timestamp":"00:11:07.144","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:18:13.679","source":"Server","level":"LOG","message":"✓ Compiled in 9ms"}
+{"timestamp":"00:19:35.097","source":"Browser","level":"ERROR","message":"./src/app/globals.css:526:3\nParsing CSS source code failed\n  524 |     </section>\n  525 |   </section>\n> 526 | );\n      |   ^\n\nUnexpected end of input\n\nGenerated code of PostCSS transform of file content of src/app/globals.css:\n./src/app/globals.css:526:3\n  524 |     </section>\n  525 |   </section>\n> 526 | );\n      |   ^\n\nImport trace:\n  Client Component Browser:\n    ./src/app/globals.css [Client Component Browser]\n    ./src/app/layout.tsx [Server Component]"}
+{"timestamp":"00:19:51.187","source":"Server","level":"LOG","message":"✓ Compiled in 35ms"}
+{"timestamp":"00:19:55.586","source":"Server","level":"ERROR","message":"[browser] \"./src/app/globals.css:526:3\\nParsing CSS source code failed\\n  524 |     </section>\\n  525 |   </section>\\n> 526 | );\\n      |   ^\\n\\nUnexpected end of input\\n\\nGenerated code of PostCSS transform of file content of src/app/globals.css:\\n./src/app/globals.css:526:3\\n  524 |     </section>\\n  525 |   </section>\\n> 526 | );\\n      |   ^\\n\\nImport trace:\\n  Client Component Browser:\\n    ./src/app/globals.css [Client Component Browser]\\n    ./src/app/layout.tsx [Server Component]\" \"\""}
+{"timestamp":"00:19:55.586","source":"Browser","level":"ERROR","message":"./src/app/globals.css:526:3\nParsing CSS source code failed\n  524 |     </section>\n  525 |   </section>\n> 526 | );\n      |   ^\n\nUnexpected end of input\n\nGenerated code of PostCSS transform of file content of src/app/globals.css:\n./src/app/globals.css:526:3\n  524 |     </section>\n  525 |   </section>\n> 526 | );\n      |   ^\n\nImport trace:\n  Client Component Browser:\n    ./src/app/globals.css [Client Component Browser]\n    ./src/app/layout.tsx [Server Component] \"\""}
+{"timestamp":"00:20:08.278","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
