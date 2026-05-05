@@ -11,6 +11,10 @@ import { ExamBank } from "@/components/ExamBank";
 import { Analytics } from "@/components/Analytics";
 import { AppProgress, emptyProgress, STORAGE_KEY } from "@/lib/storage";
 
+import GrammarDailyTrainer from "@/components/GrammarDailyTrainer";
+
+
+
 export default function Page(){
   const [view,setView]=useState<View>("dashboard");
   const [selectedDay,setSelectedDay]=useState(1);
@@ -33,7 +37,7 @@ export default function Page(){
     {view==="uttrykk" && <UttrykkTrainer day={selectedDay} setDay={setSelectedDay} progress={progress} toggleExpression={toggleExpression} toggleWord={toggleWord}/>} 
     {view==="writing" && <WritingLab day={selectedDay} setDay={setSelectedDay} progress={progress} updateWriting={updateWriting}/>} 
     {view==="speaking" && <SpeakingLab day={selectedDay} setDay={setSelectedDay} progress={progress} updateSpeaking={updateSpeaking}/>} 
-    {view==="grammar" && <GrammarLab/>} 
+    {view==="grammar" && <GrammarDailyTrainer/>} 
     {view==="exam" && <ExamBank/>} 
     {view==="analytics" && <Analytics progress={progress}/>} 
   </section></main>
