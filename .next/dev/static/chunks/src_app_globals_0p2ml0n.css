@@ -1,0 +1,469 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+:root {
+  --bg: #f6f7fb;
+  --card: #fff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --dark: #111827;
+  --ok: #15803d;
+  --bad: #b91c1c;
+  --soft: #f1f5f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+}
+
+button, select, textarea, input {
+  font: inherit;
+}
+
+main {
+  grid-template-columns: 290px 1fr;
+  gap: 24px;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+}
+
+.sidebar {
+  background: var(--card);
+  border-radius: 28px;
+  height: calc(100vh - 48px);
+  padding: 18px;
+  position: sticky;
+  top: 24px;
+  box-shadow: 0 6px 24px #0f172a0d;
+}
+
+.brand {
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.brand svg {
+  background: var(--dark);
+  color: #fff;
+  border-radius: 14px;
+  width: 42px;
+  height: 42px;
+  padding: 7px;
+}
+
+.brand span {
+  color: var(--muted);
+  font-size: 13px;
+  display: block;
+}
+
+.progressBox {
+  background: var(--soft);
+  border-radius: 20px;
+  margin-bottom: 18px;
+  padding: 14px;
+}
+
+.progressBox div:first-child {
+  justify-content: space-between;
+  display: flex;
+}
+
+.bar {
+  background: #dbe3ee;
+  border-radius: 999px;
+  height: 9px;
+  margin-top: 9px;
+  overflow: hidden;
+}
+
+.bar i {
+  background: var(--dark);
+  border-radius: 999px;
+  height: 100%;
+  display: block;
+}
+
+.sidebar nav {
+  gap: 7px;
+  display: grid;
+}
+
+.sidebar button {
+  color: #334155;
+  cursor: pointer;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 16px;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  display: flex;
+}
+
+.sidebar button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.sidebar button.active, .sidebar button:hover {
+  background: var(--dark);
+  color: #fff;
+}
+
+.content {
+  min-width: 0;
+}
+
+.grid {
+  display: grid;
+}
+
+.gap {
+  gap: 20px;
+}
+
+.twoCols {
+  grid-template-columns: minmax(300px, 420px) 1fr;
+  gap: 20px;
+}
+
+.hero, .panel, .stat, .flash {
+  background: var(--card);
+  border-radius: 28px;
+  box-shadow: 0 6px 24px #0f172a0d;
+}
+
+.hero {
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 30px;
+  display: flex;
+}
+
+.hero h1 {
+  margin: 10px 0;
+  font-size: 44px;
+  line-height: 1.05;
+}
+
+.hero p {
+  max-width: 850px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.hero button, .topline button, .flash button {
+  background: var(--dark);
+  color: #fff;
+  cursor: pointer;
+  border: 0;
+  border-radius: 16px;
+  padding: 13px 18px;
+  font-weight: 700;
+}
+
+.pill {
+  background: var(--soft);
+  border: 1px solid var(--border);
+  color: #334155;
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+}
+
+.stats {
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+  display: grid;
+}
+
+.stat {
+  padding: 18px;
+}
+
+.stat span {
+  color: #334155;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.stat svg {
+  width: 24px;
+  height: 24px;
+}
+
+.stat small {
+  color: var(--muted);
+  font-size: 13px;
+  display: block;
+}
+
+.stat b {
+  margin-top: 4px;
+  font-size: 24px;
+  display: block;
+}
+
+.panel {
+  padding: 24px;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 25px;
+}
+
+.panel p, .panel li, .flash p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.three {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  display: grid;
+}
+
+.three div, .block, .mini {
+  background: var(--soft);
+  border-radius: 20px;
+  padding: 16px;
+}
+
+.block {
+  margin-top: 14px;
+}
+
+.block h3 {
+  margin: 0 0 8px;
+}
+
+.block ul, .block ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.dayGrid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  display: grid;
+}
+
+.dayGrid button {
+  border: 1px solid var(--border);
+  cursor: pointer;
+  text-align: left;
+  background: #fff;
+  border-radius: 16px;
+  gap: 3px;
+  padding: 10px;
+  display: grid;
+}
+
+.dayGrid button.selected {
+  border-color: var(--dark);
+  outline: 2px solid var(--dark);
+}
+
+.dayGrid button.done {
+  background: #ecfdf5;
+  border-color: #86efac;
+}
+
+.dayGrid small, .dayGrid span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.scroll {
+  max-height: calc(100vh - 48px);
+  overflow: auto;
+}
+
+.topline {
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+}
+
+.topline h2 {
+  margin-top: 8px;
+}
+
+.topline button.success {
+  background: var(--ok);
+}
+
+.topline button svg {
+  vertical-align: middle;
+  width: 17px;
+  height: 17px;
+}
+
+.mini {
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+  display: flex;
+}
+
+.cards {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  display: grid;
+}
+
+.flash {
+  padding: 18px;
+  position: relative;
+}
+
+.flash.learned {
+  background: #ecfdf5;
+}
+
+.num {
+  background: var(--soft);
+  border-radius: 999px;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  font-weight: 800;
+  display: grid;
+  position: absolute;
+  top: 14px;
+  right: 14px;
+}
+
+.flash h3 {
+  padding-right: 38px;
+}
+
+.flash textarea, .bigText {
+  border: 1px solid var(--border);
+  resize: vertical;
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  min-height: 90px;
+  margin: 10px 0;
+  padding: 12px;
+}
+
+.bigText {
+  min-height: 520px;
+}
+
+.wordList {
+  flex-wrap: wrap;
+  gap: 10px;
+  display: flex;
+}
+
+.wordList button {
+  border: 1px solid var(--border);
+  cursor: pointer;
+  background: #fff;
+  border-radius: 999px;
+  padding: 9px 14px;
+}
+
+.wordList button.known {
+  background: #dcfce7;
+  border-color: #86efac;
+}
+
+.feedback {
+  gap: 8px;
+  margin-top: 12px;
+  display: grid;
+}
+
+.feedback span {
+  background: var(--soft);
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+
+.feedback .ok {
+  color: var(--ok);
+}
+
+.feedback .bad {
+  color: var(--bad);
+}
+
+select {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 14px;
+  max-width: 100%;
+  padding: 10px 12px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+@media (max-width: 1100px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    height: auto;
+    position: relative;
+  }
+
+  .stats, .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .twoCols, .three {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    display: block;
+  }
+
+  .dayGrid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  main {
+    padding: 12px;
+  }
+
+  .stats, .cards, .dayGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .topline {
+    display: block;
+  }
+}
+
+/*# sourceMappingURL=src_app_globals_0p2ml0n.css.map*/
